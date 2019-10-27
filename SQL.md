@@ -2,5 +2,5 @@ INSERT into payment_billing_system.user Values (1, 'adminemail@yahoo.com', 'admi
 INSERT into payment_billing_system.role Values (1, 'ADMIN');
 INSERT into payment_billing_system.user_role Values (1, 1);
 
-INSERT into testpayment.role Values (1, 'ADMIN'); 
+INSERT into testpayment.role Values (2, 'FINANCE'); 
 INSERT into testpayment.role Values (3, 'STUDENT'); 
